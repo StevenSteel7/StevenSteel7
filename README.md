@@ -39,12 +39,22 @@ pace:       slow and steady, mostly after dark
 <tr>
 <td width="50%" valign="top">
 
+**[OnePort](https://github.com/StevenSteel7/OnePort)**<br/>
+<sub>Samsung's My Files, Gallery, Photo Editor and Video Player, patched to run on stock Android. No root, no custom ROM, no Samsung account.</sub>
+
+<sub>`java` · `smali` · `android`</sub>
+
+</td>
+<td width="50%" valign="top">
+
 **[labelFlow](https://github.com/StevenSteel7/labelFlow)**<br/>
 <sub>An image annotation desktop app with SAM-assisted segmentation, YOLO training and support for multi-slice TIFF, CZI and DICOM.</sub>
 
 <sub>`python` · `pyqt5` · `ultralytics`</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **[Pulse](https://github.com/StevenSteel7/Pulse)**<br/>
@@ -53,40 +63,12 @@ pace:       slow and steady, mostly after dark
 <sub>`swift` · `widgetkit` · `python`</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **[Scani](https://github.com/StevenSteel7/Scani)**<br/>
 <sub>Hold <kbd>⌘</kbd>, select any text on screen, then copy, search or translate it. System-wide OCR on Apple Vision.</sub>
 
 <sub>`swift` · `vision` · `macos`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[OnePort](https://github.com/StevenSteel7/OnePort)**<br/>
-<sub>Samsung's My Files, Gallery, Photo Editor and Video Player, patched to run on stock Android. No root, no custom ROM, no Samsung account.</sub>
-
-<sub>`java` · `smali` · `android`</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[cryptoMessenger](https://github.com/StevenSteel7/cryptoMessenger)**<br/>
-<sub>A real-time messenger with read receipts, presence and attachments.</sub>
-
-<sub>`typescript` · `next.js` · `prisma` · `pusher`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[Termux toolkit](https://github.com/StevenSteel7/TermuxDebianSetup)**<br/>
-<sub>Turns an Android phone into a small Debian dev box. See also [termuxScripts](https://github.com/StevenSteel7/termuxScripts).</sub>
-
-<sub>`shell` · `termux` · `linux`</sub>
 
 </td>
 </tr>

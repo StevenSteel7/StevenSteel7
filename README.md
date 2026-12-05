@@ -1,4 +1,3 @@
-<img src="assets/banner.jpg" width="100%" alt="Late night at the desk: laptop, tablet, a golden pup and the city lights outside" />
 
 <div align="center">
 
